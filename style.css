@@ -1,0 +1,9 @@
+body{font-family:-apple-system,"Hiragino Sans",system-ui,sans-serif;max-width:720px;margin:0 auto;padding:40px 22px 80px;color:#3b2f28;background:#fbf8f3;line-height:1.7}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;border-bottom:1px solid #e6dccf;padding-bottom:14px;margin-bottom:28px}
+header a.home{font-weight:700;font-size:20px;color:#3b2f28;text-decoration:none}
+nav a{margin-left:16px;color:#8a5a3c}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:18px;margin:30px 0 6px}
+p.sub{color:#7a6a5e;margin-top:0}
+a{color:#8a5a3c}
+footer{margin-top:48px;border-top:1px solid #e6dccf;padding-top:14px;font-size:13px;color:#7a6a5e}
+ul{padding-left:20px}
